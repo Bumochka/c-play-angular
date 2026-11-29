@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@cplay.ru",
+      "password": "123456",
+      "name": "Ирина"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "title": "Stardew Valley",
+      "genre": "sim",
+      "genreLabel": "Симулятор",
+      "price": 399,
+      "image": "images/stardew.jpg",
+      "description": "Уезжаете из душного офиса в наследственную ферму деда."
+    },
+    {
+      "id": 2,
+      "title": "Spiritfarer",
+      "genre": "adventure",
+      "genreLabel": "Приключение",
+      "price": 549,
+      "image": "images/spiritfarer.jpg",
+      "description": "Уютная игра-приключение о прощании и путешествии по морю."
+    },
+    {
+      "id": 3,
+      "title": "It Takes Two",
+      "genre": "adventure",
+      "genreLabel": "Приключение",
+      "price": 599,
+      "image": "images/ittakestwo.jpg",
+      "description": "Кооперативное приключение для двоих."
+    },
+    {
+      "id": 4,
+      "title": "Unpacking",
+      "genre": "puzzle",
+      "genreLabel": "Головоломка",
+      "price": 299,
+      "image": "images/unpacking.jpg",
+      "description": "Медитативная головоломка о распаковке вещей после переезда."
+    }
+  ]
+}
