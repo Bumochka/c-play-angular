@@ -475,3 +475,121 @@ h1, h2, h3, .logo {
   color: var(--muted);
   font-size: 14px;
 }
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #FDE4EE, #EFE6FA);
+  padding: 20px;
+}
+
+.auth-card {
+  background: var(--white);
+  border-radius: 22px;
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 12px 30px rgba(227, 116, 163, 0.2);
+}
+
+.auth-logo {
+  font-family: 'Wix Madefor Display', 'Nunito', sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  text-align: center;
+  color: var(--pink-dark);
+  margin-bottom: 6px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #FBDDE9;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--pink-dark);
+}
+
+.form-group.has-error input {
+  border-color: #E05263;
+}
+
+.form-help-text {
+  display: block;
+  color: #E05263;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.auth-btn {
+  width: 100%;
+  text-align: center;
+}
+
+.auth-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.alert {
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.alert-danger {
+  background: #FDE8EA;
+  color: #C83E4D;
+}
+
+.alert-success {
+  background: var(--mint);
+  color: #2E7D52;
+}
