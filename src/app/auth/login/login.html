@@ -1,15 +1,68 @@
 <p class="auth-subtitle">Войдите, чтобы перейти в магазин</p>
-<form class="auth-form">
-  <div class="form-group">
+
+@if (message.text) {
+  <div class="alert alert-{{ message.type }}">
+    {{ message.text }}
+  </div>
+}
+
+<form class="auth-form" [formGroup]="form" (ngSubmit)="onSubmit()">
+  <div
+    class="form-group"
+    [class.has-error]="form.get('email')?.invalid && form.get('email')?.touched"
+  >
     <label for="email">Email</label>
-    <input type="email" id="email" placeholder="Введите ваш email">
+    <input
+      type="email"
+      id="email"
+      placeholder="Введите ваш email"
+      formControlName="email"
+    >
+    @if (form.get('email')?.invalid && form.get('email')?.touched) {
+      <span class="form-help-text">
+        @if (form.get('email')?.errors?.['required']) {
+          <span>Email не может быть пустым.</span>
+        }
+        @if (form.get('email')?.errors?.['email']) {
+          <span>Введите корректный email.</span>
+        }
+      </span>
+    }
   </div>
-  <div class="form-group">
+
+  <div
+    class="form-group"
+    [class.has-error]="form.get('password')?.invalid && form.get('password')?.touched"
+  >
     <label for="password">Пароль</label>
-    <input type="password" id="password" placeholder="Введите пароль">
+    <input
+      type="password"
+      id="password"
+      placeholder="Введите пароль"
+      formControlName="password"
+    >
+    @if (form.get('password')?.invalid && form.get('password')?.touched) {
+      <span class="form-help-text">
+        @if (form.get('password')?.errors?.['required']) {
+          <span>Пароль не может быть пустым.</span>
+        }
+        @if (form.get('password')?.errors?.['minlength']) {
+          <span>
+            Пароль должен быть не менее
+            {{ form.get('password')?.errors?.['minlength']?.['requiredLength'] }}
+            символов. Сейчас
+            {{ form.get('password')?.errors?.['minlength']?.['actualLength'] }}.
+          </span>
+        }
+      </span>
+    }
   </div>
-  <button type="submit" class="btn auth-btn">Войти</button>
+
+  <button type="submit" class="btn auth-btn" [disabled]="form.invalid">
+    Войти
+  </button>
 </form>
+
 <p class="auth-footer">
   Нет аккаунта? <a routerLink="/registration">Зарегистрироваться!</a>
 </p>
