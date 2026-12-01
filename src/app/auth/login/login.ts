@@ -53,10 +53,7 @@ export class Login implements OnInit {
           this.message.text = '';
           window.localStorage.setItem('user', JSON.stringify(user));
           this.authService.login();
-          this.showMessage({
-            text: `Добро пожаловать, ${user.name}!`,
-            type: 'success',
-          });
+          this.router.navigate(['/system', 'home']);
         } else {
           this.showMessage({
             text: 'Пароль не верный',

@@ -593,3 +593,47 @@ h1, h2, h3, .logo {
   background: var(--mint);
   color: #2E7D52;
 }
+
+.profile-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  background: var(--white);
+  border: 2px solid #FBDDE9;
+  border-radius: 16px;
+  min-width: 190px;
+  box-shadow: 0 10px 25px rgba(227, 116, 163, 0.2);
+  padding: 8px;
+  z-index: 100;
+}
+
+.profile-dropdown.open .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dropdown-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #FCE3EE;
+  color: var(--pink-dark);
+}
