@@ -1,0 +1,91 @@
+<section class="hero">
+  <div class="container hero-box">
+    <div class="hero-text">
+      <h1>Игры для твоих вечеров</h1>
+      <p>Магазин видеоигр. Ключ приходит на почту сразу после оплаты — можно играть уже через минуту.</p>
+      <div class="hero-buttons">
+        <a routerLink="/system/catalog" class="btn">Смотреть каталог</a>
+        <a href="#hits" class="btn btn-outline">Хиты недели</a>
+      </div>
+    </div>
+    <img src="images/stardew.jpg" alt="logotip" class="hero-img">
+  </div>
+</section>
+
+<section class="section" id="hits">
+  <div class="container">
+    <h2 class="section-title">Хиты недели:</h2>
+    <div class="grid">
+      <div class="card">
+        <a routerLink="/system/product"><img src="images/stardew.jpg" alt="Stardew Valley"></a>
+        <div class="card-body">
+          <span class="badge">Симулятор</span>
+          <h3><a routerLink="/system/product">Stardew Valley</a></h3>
+          <div class="card-bottom">
+            <span class="price">{{ 399 | number:'1.0-0' }} ₽</span>
+            <a routerLink="/system/product" class="btn btn-small">Подробнее</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a routerLink="/system/catalog"><img src="images/spiritfarer.jpg" alt="Spiritfarer"></a>
+        <div class="card-body">
+          <span class="badge badge-lavender">Приключение</span>
+          <h3><a routerLink="/system/catalog">Spiritfarer</a></h3>
+          <div class="card-bottom">
+            <span class="price">{{ 549 | number:'1.0-0' }} ₽</span>
+            <a routerLink="/system/catalog" class="btn btn-small">Подробнее</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a routerLink="/system/catalog"><img src="images/ittakestwo.jpg" alt="It Takes Two"></a>
+        <div class="card-body">
+          <span class="badge badge-lavender">Приключение</span>
+          <h3><a routerLink="/system/catalog">It Takes Two</a></h3>
+          <div class="card-bottom">
+            <span class="price">{{ 599 | number:'1.0-0' }} ₽</span>
+            <a routerLink="/system/catalog" class="btn btn-small">Подробнее</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a routerLink="/system/catalog"><img src="images/unpacking.jpg" alt="Unpacking"></a>
+        <div class="card-body">
+          <span class="badge badge-mint">Головоломка</span>
+          <h3><a routerLink="/system/catalog">Unpacking</a></h3>
+          <div class="card-bottom">
+            <span class="price">{{ 299 | number:'1.0-0' }} ₽</span>
+            <a routerLink="/system/catalog" class="btn btn-small">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section advantages">
+  <div class="container">
+    <h2 class="section-title">Почему у нас лучше</h2>
+    <div class="advantages-grid">
+      <div class="advantage">
+        <div class="adv-num">1</div>
+        <h3>Мгновенная выдача</h3>
+        <p>Ключ игры приходит на почту через пару минут после оплаты.</p>
+      </div>
+      <div class="advantage">
+        <div class="adv-num">2</div>
+        <h3>Кэшбэк баллами</h3>
+        <p>Возвращаем 5% от покупки баллами и дарим скидки на день рождения.</p>
+      </div>
+      <div class="advantage">
+        <div class="adv-num">3</div>
+        <h3>Живая поддержка</h3>
+        <p>Отвечаем в чате с 9:00 до 23:00 и помогаем даже ночью в релизы.</p>
+      </div>
+    </div>
+  </div>
+</section>

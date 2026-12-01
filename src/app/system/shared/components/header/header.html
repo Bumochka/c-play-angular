@@ -1,0 +1,24 @@
+<header class="header">
+  <div class="container header-inner">
+    <a routerLink="/system/home" class="logo">C-play</a>
+
+    <nav class="nav">
+      <a routerLink="/system/home" routerLinkActive="active">Главная</a>
+      <a routerLink="/system/catalog" routerLinkActive="active">Каталог</a>
+      <a routerLink="/system/manage" routerLinkActive="active">Управление</a>
+      <button class="cart-btn" id="cartBtn">Корзина: <span id="cartCount">0</span></button>
+
+      <div class="profile-dropdown" cplayDropdown>
+        <button type="button" class="cart-btn">
+          Здравствуйте, {{ user.name }} ▾
+        </button>
+        <div class="dropdown-menu">
+          <a routerLink="/system/manage" class="dropdown-item">➕ Добавить игру</a>
+          <button type="button" class="dropdown-item logout-btn" (click)="onLogout()">
+            🚪 Выйти
+          </button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
